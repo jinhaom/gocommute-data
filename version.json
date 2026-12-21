@@ -1,30 +1,30 @@
 {
  "schema": 1,
- "data_date": "2026-12-08",
- "built_at": "2026-12-12T18:21:48Z",
+ "data_date": "2026-12-21",
+ "built_at": "2026-12-21T10:42:02Z",
  "built_by": "gocommute-data pipeline (GitHub Actions)",
  "zip": {
-  "name": "transit-data-2026-12-08.zip",
-  "bytes": 4257808,
-  "sha256": "df4d5cf25598ca3946c6a996e143fe56872b9ee107a00c89db338f75e587bd98",
-  "url": "https://github.com/jinhaom/gocommute-data/releases/download/data-2026-12-08/transit-data-2026-12-08.zip"
+  "name": "transit-data-2026-12-21.zip",
+  "bytes": 4260209,
+  "sha256": "8e2250318748d29b64153f4e1869639370897ea426f6a6fb10ab7986f6d44383",
+  "url": "https://github.com/jinhaom/gocommute-data/releases/download/data-2026-12-21/transit-data-2026-12-21.zip"
  },
- "manifest_sha256": "cab76de8897b6a0ace9bcda0735c2dc07de9059cf1e63736370436589b5df50d",
+ "manifest_sha256": "39ae5399a3df0841c3a883a72c10415309717330fedffd9588bceb1a0be21fe9",
  "files": [
   {
    "name": "transit_static.json",
-   "bytes": 6623643,
-   "sha256": "20f2ef2de61519943f09468274f0ab550ab3d4a7a74eb4c8e9155863659f9236"
+   "bytes": 6630530,
+   "sha256": "2a4830e716361dff02b55e0c4cd03afb7f2380642f7dbba335f8e491e86c253d"
   },
   {
    "name": "transit_fares.jsonl",
-   "bytes": 18766300,
-   "sha256": "835f60c1e093f03f258277daa9fe02590affe813f1b85fade99b5c414fb7ecdf"
+   "bytes": 18783287,
+   "sha256": "44821f7543ff6de597eb2a7c43d6d245e390f22b12524758984425de596d0d20"
   },
   {
    "name": "transit_headway.json",
-   "bytes": 2174625,
-   "sha256": "67f36df382f0384ee3934623c63832f614e7b714648300742b3a4502e4043077"
+   "bytes": 2188160,
+   "sha256": "455205bced0d639efb65594163ca4c529d0837701557426ec49567b6244150e2"
   },
   {
    "name": "transit_mtr_fares.tsv",
@@ -33,13 +33,13 @@
   },
   {
    "name": "operator_stop_map.json",
-   "bytes": 2994190,
-   "sha256": "459ac97d21c2179c1d2d6e3e89e1bfcf085bd98a6ea71b917ef3e0c43d546069"
+   "bytes": 2992922,
+   "sha256": "0e051b7794501d2741870010e9d17a82d6f5a3ee31167a6e956eefc0a1a2ade8"
   },
   {
    "name": "manifest.json",
-   "bytes": 852,
-   "sha256": "cab76de8897b6a0ace9bcda0735c2dc07de9059cf1e63736370436589b5df50d"
+   "bytes": 862,
+   "sha256": "39ae5399a3df0841c3a883a72c10415309717330fedffd9588bceb1a0be21fe9"
   }
  ]
 }
